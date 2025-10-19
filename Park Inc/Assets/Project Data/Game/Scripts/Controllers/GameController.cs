@@ -221,6 +221,7 @@ namespace Watermelon
             WinStage = true;
 
             GameAudioController.VibrateLevelFinish();
+            ScoreManagerGINVO.Instance.SubmitPlayerScore(CurrentLevelId);
         }
 
         public static void SkipLevel()
